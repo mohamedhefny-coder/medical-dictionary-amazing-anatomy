@@ -1,0 +1,362 @@
+[
+  {
+    "id": 1,
+    "term_en": "Abdomen",
+    "term_ar": "البطن",
+    "definition_en": "The belly area containing digestive organs including the stomach, intestines, liver, and kidneys",
+    "definition_ar": "المنطقة البطنية التي تحتوي على الأعضاء الهضمية بما في ذلك المعدة والأمعاء والكبد والكليتين",
+    "category": "Anatomy",
+    "tags": ["abdomen", "digestive", "cavity"]
+  },
+  {
+    "id": 2,
+    "term_en": "Artery",
+    "term_ar": "الشريان",
+    "definition_en": "A blood vessel that carries blood away from the heart to the rest of the body",
+    "definition_ar": "وعاء دموي ينقل الدم بعيداً عن القلب إلى باقي أجزاء الجسم",
+    "category": "Cardiovascular",
+    "tags": ["blood", "heart", "vessel"]
+  },
+  {
+    "id": 3,
+    "term_en": "Vein",
+    "term_ar": "الوريد",
+    "definition_en": "A blood vessel that carries blood back to the heart from the body",
+    "definition_ar": "وعاء دموي ينقل الدم مرة أخرى إلى القلب من الجسم",
+    "category": "Cardiovascular",
+    "tags": ["blood", "heart", "vessel"]
+  },
+  {
+    "id": 4,
+    "term_en": "Neuron",
+    "term_ar": "الخلية العصبية",
+    "definition_en": "The basic unit of the nervous system that transmits electrical signals throughout the body",
+    "definition_ar": "الوحدة الأساسية للجهاز العصبي التي تنقل الإشارات الكهربائية في جميع أنحاء الجسم",
+    "category": "Neurology",
+    "tags": ["nerve", "brain", "signal"]
+  },
+  {
+    "id": 5,
+    "term_en": "Antibody",
+    "term_ar": "الجسم المضاد",
+    "definition_en": "A protein produced by the immune system to fight infections and harmful substances",
+    "definition_ar": "بروتين ينتجه جهاز المناعة لمحاربة العدوى والمواد الضارة",
+    "category": "Immunology",
+    "tags": ["immune", "infection", "protein"]
+  },
+  {
+    "id": 6,
+    "term_en": "Biopsy",
+    "term_ar": "أخذ عينة (الخزعة)",
+    "definition_en": "A procedure to remove a small sample of tissue for examination under a microscope",
+    "definition_ar": "إجراء لإزالة عينة صغيرة من النسيج لفحصها تحت المجهر",
+    "category": "Pathology",
+    "tags": ["diagnosis", "tissue", "sample"]
+  },
+  {
+    "id": 7,
+    "term_en": "Atrophy",
+    "term_ar": "ضمور العضلات",
+    "definition_en": "The wasting away or decrease in size of a body part or tissue",
+    "definition_ar": "الضمور أو تناقص حجم جزء من الجسم أو النسيج",
+    "category": "Pathology",
+    "tags": ["disease", "muscle", "degeneration"]
+  },
+  {
+    "id": 8,
+    "term_en": "Hypertension",
+    "term_ar": "ارتفاع ضغط الدم",
+    "definition_en": "A condition where blood pressure is consistently higher than normal, increasing heart disease risk",
+    "definition_ar": "حالة يكون فيها ضغط الدم أعلى باستمرار من الطبيعي، مما يزيد من خطر أمراض القلب",
+    "category": "Cardiovascular",
+    "tags": ["blood", "pressure", "disease"]
+  },
+  {
+    "id": 9,
+    "term_en": "Hypoglycemia",
+    "term_ar": "انخفاض السكر في الدم",
+    "definition_en": "A condition where blood sugar levels are lower than normal",
+    "definition_ar": "حالة يكون فيها مستوى السكر في الدم أقل من الطبيعي",
+    "category": "Endocrinology",
+    "tags": ["blood", "sugar", "disease"]
+  },
+  {
+    "id": 10,
+    "term_en": "Thyroid",
+    "term_ar": "الغدة الدرقية",
+    "definition_en": "An endocrine gland in the neck that produces hormones regulating metabolism and growth",
+    "definition_ar": "غدة صماء في الرقبة تنتج هرمونات تنظم التمثيل الغذائي والنمو",
+    "category": "Endocrinology",
+    "tags": ["hormone", "gland", "metabolism"]
+  },
+  {
+    "id": 11,
+    "term_en": "Pancreas",
+    "term_ar": "البنكرياس",
+    "definition_en": "An organ that produces insulin and digestive enzymes",
+    "definition_ar": "عضو ينتج الأنسولين والإنزيمات الهاضمة",
+    "category": "Anatomy",
+    "tags": ["organ", "digestive", "hormone"]
+  },
+  {
+    "id": 12,
+    "term_en": "Liver",
+    "term_ar": "الكبد",
+    "definition_en": "The largest internal organ that produces bile and filters blood",
+    "definition_ar": "أكبر عضو داخلي ينتج الصفراء وينقي الدم",
+    "category": "Anatomy",
+    "tags": ["organ", "digestive", "detoxification"]
+  },
+  {
+    "id": 13,
+    "term_en": "Kidney",
+    "term_ar": "الكلية",
+    "definition_en": "An organ that filters waste products from blood and produces urine",
+    "definition_ar": "عضو يصفي المنتجات الضارة من الدم وينتج البول",
+    "category": "Anatomy",
+    "tags": ["organ", "urinary", "filtration"]
+  },
+  {
+    "id": 14,
+    "term_en": "Heart",
+    "term_ar": "القلب",
+    "definition_en": "The muscular organ that pumps blood throughout the body",
+    "definition_ar": "العضو العضلي الذي يضخ الدم في جميع أنحاء الجسم",
+    "category": "Cardiovascular",
+    "tags": ["organ", "blood", "circulation"]
+  },
+  {
+    "id": 15,
+    "term_en": "Lung",
+    "term_ar": "الرئة",
+    "definition_en": "An organ in the chest that exchanges oxygen and carbon dioxide during respiration",
+    "definition_ar": "عضو في الصدر يتبادل الأكسجين وثاني أكسيد الكربون أثناء التنفس",
+    "category": "Respiratory",
+    "tags": ["organ", "respiratory", "breathing"]
+  },
+  {
+    "id": 16,
+    "term_en": "Brain",
+    "term_ar": "الدماغ",
+    "definition_en": "The central organ of the nervous system controlling all body functions",
+    "definition_ar": "العضو المركزي للجهاز العصبي الذي يتحكم في جميع وظائف الجسم",
+    "category": "Neurology",
+    "tags": ["organ", "nerve", "central"]
+  },
+  {
+    "id": 17,
+    "term_en": "Spinal Cord",
+    "term_ar": "النخاع الشوكي",
+    "definition_en": "A bundle of nerves extending from the brain through the vertebral column",
+    "definition_ar": "حزمة من الأعصاب تمتد من الدماغ عبر العمود الفقري",
+    "category": "Neurology",
+    "tags": ["nerve", "central", "spinal"]
+  },
+  {
+    "id": 18,
+    "term_en": "Femur",
+    "term_ar": "عظم الفخذ",
+    "definition_en": "The thighbone, the longest and strongest bone in the human body",
+    "definition_ar": "عظم الفخذ، أطول وأقوى عظم في جسم الإنسان",
+    "category": "Skeletal",
+    "tags": ["bone", "leg", "support"]
+  },
+  {
+    "id": 19,
+    "term_en": "Patella",
+    "term_ar": "عظم الرضفة",
+    "definition_en": "The kneecap bone that protects the knee joint",
+    "definition_ar": "عظم الرضفة التي تحمي مفصل الركبة",
+    "category": "Skeletal",
+    "tags": ["bone", "knee", "protection"]
+  },
+  {
+    "id": 20,
+    "term_en": "Cartilage",
+    "term_ar": "الغضروف",
+    "definition_en": "A flexible connective tissue found in joints and the ears",
+    "definition_ar": "نسيج ضام مرن يوجد في المفاصل والأذنين",
+    "category": "Skeletal",
+    "tags": ["tissue", "joint", "flexible"]
+  },
+  {
+    "id": 21,
+    "term_en": "Muscle",
+    "term_ar": "العضلة",
+    "definition_en": "A tissue that contracts to produce movement and generate heat",
+    "definition_ar": "نسيج ينقبض لإنتاج الحركة وتوليد الحرارة",
+    "category": "Muscular",
+    "tags": ["tissue", "movement", "contraction"]
+  },
+  {
+    "id": 22,
+    "term_en": "Tendon",
+    "term_ar": "الوتر",
+    "definition_en": "A connective tissue that attaches muscle to bone",
+    "definition_ar": "نسيج ضام يربط العضلة بالعظم",
+    "category": "Muscular",
+    "tags": ["tissue", "connection", "joint"]
+  },
+  {
+    "id": 23,
+    "term_en": "Ligament",
+    "term_ar": "الرباط",
+    "definition_en": "A connective tissue that holds bones together at joints",
+    "definition_ar": "نسيج ضام يربط العظام معاً عند المفاصل",
+    "category": "Skeletal",
+    "tags": ["tissue", "connection", "joint"]
+  },
+  {
+    "id": 24,
+    "term_en": "Epidermis",
+    "term_ar": "البشرة",
+    "definition_en": "The outermost layer of skin that provides protection",
+    "definition_ar": "الطبقة الخارجية من الجلد التي توفر الحماية",
+    "category": "Integumentary",
+    "tags": ["skin", "layer", "protection"]
+  },
+  {
+    "id": 25,
+    "term_en": "Dermis",
+    "term_ar": "الأدمة",
+    "definition_en": "The layer of skin beneath the epidermis containing blood vessels and nerves",
+    "definition_ar": "الطبقة الجلدية تحت البشرة تحتوي على الأوعية الدموية والأعصاب",
+    "category": "Integumentary",
+    "tags": ["skin", "layer", "blood"]
+  },
+  {
+    "id": 26,
+    "term_en": "Pharynx",
+    "term_ar": "البلعوم",
+    "definition_en": "The throat, a tube that connects the mouth to the esophagus",
+    "definition_ar": "الحلق، أنبوب يربط الفم بالمريء",
+    "category": "Respiratory",
+    "tags": ["throat", "digestive", "respiratory"]
+  },
+  {
+    "id": 27,
+    "term_en": "Larynx",
+    "term_ar": "الحنجرة",
+    "definition_en": "The voice box that contains the vocal cords",
+    "definition_ar": "صندوق الصوت الذي يحتوي على الأحبال الصوتية",
+    "category": "Respiratory",
+    "tags": ["throat", "voice", "respiratory"]
+  },
+  {
+    "id": 28,
+    "term_en": "Trachea",
+    "term_ar": "القصبة الهوائية",
+    "definition_en": "The windpipe that carries air from the larynx to the lungs",
+    "definition_ar": "الأنبوب الهوائي الذي ينقل الهواء من الحنجرة إلى الرئتين",
+    "category": "Respiratory",
+    "tags": ["airway", "respiratory", "tube"]
+  },
+  {
+    "id": 29,
+    "term_en": "Esophagus",
+    "term_ar": "المريء",
+    "definition_en": "A tube that carries food from the mouth to the stomach",
+    "definition_ar": "أنبوب ينقل الطعام من الفم إلى المعدة",
+    "category": "Digestive",
+    "tags": ["digestive", "food", "tube"]
+  },
+  {
+    "id": 30,
+    "term_en": "Stomach",
+    "term_ar": "المعدة",
+    "definition_en": "A muscular organ that breaks down food using acid and enzymes",
+    "definition_ar": "عضو عضلي يحلل الطعام باستخدام الحمض والإنزيمات",
+    "category": "Digestive",
+    "tags": ["digestive", "organ", "food"]
+  },
+  {
+    "id": 31,
+    "term_en": "Small Intestine",
+    "term_ar": "الأمعاء الدقيقة",
+    "definition_en": "A long tube where most nutrient absorption occurs",
+    "definition_ar": "أنبوب طويل حيث يتم امتصاص معظم العناصر الغذائية",
+    "category": "Digestive",
+    "tags": ["digestive", "absorption", "nutrients"]
+  },
+  {
+    "id": 32,
+    "term_en": "Large Intestine",
+    "term_ar": "الأمعاء الغليظة",
+    "definition_en": "The final part of the digestive system that absorbs water and electrolytes",
+    "definition_ar": "الجزء الأخير من الجهاز الهضمي الذي يمتص الماء والشوارد",
+    "category": "Digestive",
+    "tags": ["digestive", "absorption", "water"]
+  },
+  {
+    "id": 33,
+    "term_en": "Glucose",
+    "term_ar": "الجلوكوز",
+    "definition_en": "A simple sugar that serves as the primary energy source for cells",
+    "definition_ar": "سكر بسيط يعمل كمصدر الطاقة الأساسي للخلايا",
+    "category": "Biochemistry",
+    "tags": ["sugar", "energy", "blood"]
+  },
+  {
+    "id": 34,
+    "term_en": "Hemoglobin",
+    "term_ar": "الهيموجلوبين",
+    "definition_en": "A protein in red blood cells that carries oxygen throughout the body",
+    "definition_ar": "بروتين في خلايا الدم الحمراء ينقل الأكسجين في جميع أنحاء الجسم",
+    "category": "Hematology",
+    "tags": ["blood", "oxygen", "protein"]
+  },
+  {
+    "id": 35,
+    "term_en": "Plasma",
+    "term_ar": "البلازما",
+    "definition_en": "The liquid component of blood that carries cells and nutrients",
+    "definition_ar": "المكون السائل للدم الذي ينقل الخلايا والعناصر الغذائية",
+    "category": "Hematology",
+    "tags": ["blood", "liquid", "cells"]
+  },
+  {
+    "id": 36,
+    "term_en": "Lymph",
+    "term_ar": "اللمف",
+    "definition_en": "A clear fluid in the lymphatic system that helps fight infections",
+    "definition_ar": "سائل صافٍ في الجهاز اللمفاوي يساعد في محاربة العدوى",
+    "category": "Immunology",
+    "tags": ["immune", "fluid", "infection"]
+  },
+  {
+    "id": 37,
+    "term_en": "Mitochondria",
+    "term_ar": "الميتوكوندريا",
+    "definition_en": "The powerhouse of the cell that produces energy through cellular respiration",
+    "definition_ar": "مصنع الطاقة في الخلية التي تنتج الطاقة من خلال التنفس الخلوي",
+    "category": "Cell Biology",
+    "tags": ["cell", "energy", "organelle"]
+  },
+  {
+    "id": 38,
+    "term_en": "Ribosome",
+    "term_ar": "الريبوسوم",
+    "definition_en": "A cellular structure that synthesizes proteins according to DNA instructions",
+    "definition_ar": "هيكل خلوي يصنع البروتينات وفقاً لتعليمات DNA",
+    "category": "Cell Biology",
+    "tags": ["cell", "protein", "organelle"]
+  },
+  {
+    "id": 39,
+    "term_en": "Chromosome",
+    "term_ar": "الكروموسوم",
+    "definition_en": "A structure containing genes and DNA found in the cell nucleus",
+    "definition_ar": "هيكل يحتوي على الجينات و DNA الموجود في نواة الخلية",
+    "category": "Genetics",
+    "tags": ["gene", "dna", "inheritance"]
+  },
+  {
+    "id": 40,
+    "term_en": "Gene",
+    "term_ar": "الجين",
+    "definition_en": "A unit of heredity that controls a specific trait or characteristic",
+    "definition_ar": "وحدة وراثية تتحكم في سمة أو خاصية محددة",
+    "category": "Genetics",
+    "tags": ["inheritance", "dna", "trait"]
+  }
+]
